@@ -1,0 +1,43 @@
+.li {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  margin: 8px 0;
+}
+
+.link {
+  flex-grow: 1;
+  text-decoration: none;
+  color: inherit;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.button {
+  padding: 4px 8px;
+  border: none;
+  border-radius: 4px;
+  cursor: pointer;
+}
+
+.editing {
+  background: #e6cd83;
+}
+
+.delete {
+  background: #ea7581;
+  color: white;
+}
+
+.taskPage {
+  padding: 20px;
+  max-width: 500px;
+  margin: 0 auto;
+}
+
+.taskPage button {
+  margin-right: 10px;
+  padding: 5px 10px;
+  cursor: pointer;
+}
